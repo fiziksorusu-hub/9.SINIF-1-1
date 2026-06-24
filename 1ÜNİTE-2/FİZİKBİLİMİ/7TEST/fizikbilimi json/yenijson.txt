@@ -1,0 +1,48 @@
+[
+  {
+    "id": "1",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(1).png",
+    "dogruCevap": "A"
+  },
+  {
+    "id": "2",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(2).png",
+    "dogruCevap": "C"
+  },
+  {
+    "id": "3",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(3).png",
+    "dogruCevap": "C"
+  },
+  {
+    "id": "4",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(4).png",
+    "dogruCevap": "C"
+  },
+  {
+    "id": "5",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(5).png",
+    "dogruCevap": "C"
+  },
+  {
+    "id": "6",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(6).png",
+    "dogruCevap": "C"
+  },
+  {
+    "id": "7",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(7).png",
+    "dogruCevap": "C"
+  },
+  {
+    "id": "8",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(8).png",
+    "dogruCevap": "C"
+  },
+  {
+    "id": "9",
+    "soruResmi": "https://raw.githubusercontent.com/fiziksorusu-hub/9.s-n-f-sorular-/main/bilimadamlar%C4%B1/a%20(9).png",
+    "dogruCevap": "C"
+  }
+ 
+]
